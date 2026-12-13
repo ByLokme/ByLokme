@@ -3,7 +3,7 @@
 [![](https://visitcount.itsvg.in/api?id=YusufSmsk&icon=0&color=12)](https://visitcount.itsvg.in)
 
 <h1 align="center">Merhaba 👋, Ben Enes</h1>
-<h3 align="center">Bilgisayar Programcılığı 1.sınıf öğrencisiyim</h3>
+<h3 align="center">Bilgisayar Programcılığı 2.sınıf öğrencisiyim</h3>
 
 
 ## 🌐 Socials:
